@@ -1,0 +1,7 @@
+﻿Variable,Description,Unit,Label
+Genotype,Specific Phyllostegia species,,"PhyKaa, PhyMol"
+Inocula,"Type of microbial treatment: includes mixed (combination of donor leaf phyllosphere consortia and M. aphidis), isolate (M. aphidis only), and control (autoclaved sham control)",,"Isolate, Mixed, Control"
+Frequency,"Number of inoculations, some individuals are treated every monitoring period, while the singe are treated once at outplant",,"Single, Quarterly"
+Timepoint,"Outplant = 0, Q1 = 1, Q2 =2, etc.",,"0, 1, 2… "
+Height,Height of individual from soil bed to apex,Centimeters (cm),
+Leaf count,Number of leaves on the individual,Integers,
