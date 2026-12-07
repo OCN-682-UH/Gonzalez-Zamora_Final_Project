@@ -2,6 +2,8 @@
 
 ## Final Project: Palikea Mint App `README.md`
 
+Click [here](https://01a2521b-78fb-68d2-f3d5-1fb318fcb251.share.connect.posit.cloud) to access the app!
+
 ### Project Description
 
 - This final project is based on data from my ongoing research assessing the application of microbial transplants on the performance of endemic mint species:
@@ -61,3 +63,13 @@ remotes::install_github("jbgb13/peRReo")   # colour palettes, not on CRAN
 4.  Paths
 
 All paths are relative and are to be resolved by the user with `here()` from the repository root. Static images are registered with `addResourcePath()`, the app runs regardless of working directory.
+
+### App Deployment
+
+```         
+rsconnect::deployApp(
+  appDir   = here::here(),
+  appFiles = c("app.R", "Data", "www"),
+  appTitle = "Palikea Mint App"
+)
+```
