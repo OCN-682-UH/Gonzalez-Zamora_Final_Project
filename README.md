@@ -40,6 +40,8 @@ Click [here](https://01a2521b-78fb-68d2-f3d5-1fb318fcb251.share.connect.posit.cl
     PhyKaa_Plant.png
     PhyMol_Plant.png
     palikea.png
+  Scripts/
+    PalikeaApp.R
 ```
 ````
 
@@ -82,7 +84,7 @@ Click [here](https://01a2521b-78fb-68d2-f3d5-1fb318fcb251.share.connect.posit.cl
 
   - Because survival differs, the surviving *P. kaalaensis* are not a representative sample of all out planted individuals.
 
-  -  The figures thereby *understate* species performance
+  - The figures thereby *understate* species performance
 
 - Where a treatment group holds fewer than three surviving plants, the violin is estimating a density from almost nothing.
 
